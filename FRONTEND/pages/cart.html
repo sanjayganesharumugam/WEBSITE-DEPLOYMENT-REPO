@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#065f46">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="../js/theme.js"></script>
+  <title>Your cart | Restaurant Elegance</title>
+  <link rel="icon" type="image/png" href="../images/branding/favicon.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/cart.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="menu.html" aria-label="Restaurant Elegance home">
+      <img src="../images/branding/restaurant-elegance-logo-white.png" alt="Restaurant Elegance">
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="menu.html">Menu</a>
+      <a class="active" href="cart.html">Cart</a>
+      <a href="orders.html">My orders</a>
+    </nav>
+  </header>
+  <main class="container cart-page">
+    <div class="page-heading">
+      <p class="eyebrow">Your selection</p>
+      <h1>Your cart</h1>
+      <p class="cart-intro">A few thoughtful choices, prepared just for you.</p>
+    </div>
+    <div class="cart-layout">
+      <section class="panel cart-items-panel" aria-label="Cart items">
+        <div id="cart-lines" aria-live="polite"></div>
+      </section>
+      <aside class="panel order-summary" aria-labelledby="summary-title">
+        <p class="eyebrow">Almost yours</p>
+        <h2 id="summary-title">Order summary</h2>
+        <div class="row subtotal-row"><span>Subtotal</span><strong id="cart-total">₹0.00</strong></div>
+        <p class="summary-total">Choose payment</p>
+        <div class="payment-options">
+          <label class="payment-option">
+            <input type="radio" name="payment" value="razorpay" checked>
+            <span><strong>Pay online</strong><small>Secure checkout with Razorpay</small></span>
+          </label>
+          <label class="payment-option">
+            <input type="radio" name="payment" value="cod">
+            <span><strong>Cash on delivery</strong><small>Pay when your order arrives</small></span>
+          </label>
+        </div>
+        <div class="test-mode" role="note">
+          <strong>Test mode &middot; sample payment details</strong>
+          Online payments use placeholder Razorpay keys. When real test keys are set, pay with
+          sample UPI <code>success@razorpay</code> or sample card <code>4111 1111 1111 1111</code>
+          (any future expiry, any CVV).
+        </div>
+        <p id="cart-message" aria-live="polite"></p>
+        <button id="checkout" type="button">Place order</button>
+      </aside>
+    </div>
+  </main>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/payment.js"></script>
+  <script src="../js/cart.js"></script>
+</body>
+</html>

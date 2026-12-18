@@ -1,0 +1,152 @@
+.auth-page {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(var(--accent-rgb), .08), transparent 24rem),
+    var(--paper);
+}
+
+.auth-shell {
+  position: relative;
+  display: grid;
+  min-height: calc(100vh - 88px);
+  place-items: center;
+  overflow: hidden;
+  padding: clamp(3rem, 8vw, 7rem) 1.25rem;
+  isolation: isolate;
+  background:
+    linear-gradient(90deg, rgba(var(--bg-rgb), .94), rgba(var(--bg-rgb), .78)),
+    url("../images/hero/dining-atmosphere.jpg") center / cover no-repeat;
+}
+
+.auth-shell::before {
+  position: absolute;
+  z-index: -1;
+  inset: clamp(.7rem, 2vw, 1.5rem);
+  border: 1px solid rgba(var(--ink-rgb), .12);
+  content: "";
+  pointer-events: none;
+}
+
+.auth-card {
+  width: min(480px, 100%);
+  padding: clamp(2rem, 5vw, 3.25rem);
+  border: 1px solid rgba(var(--accent-rgb), .32);
+  border-radius: 20px;
+  background:
+    var(--card-grad);
+  box-shadow: 0 28px 90px rgba(var(--shadow-rgb), .48);
+  backdrop-filter: blur(12px);
+}
+
+.auth-card.feedback-card {
+  width: min(560px, 100%);
+}
+
+.auth-card h1 {
+  margin-bottom: .75rem;
+  font-size: clamp(2.4rem, 6vw, 3.5rem);
+}
+
+.auth-card .eyebrow {
+  margin-bottom: .7rem;
+}
+
+.auth-intro {
+  max-width: 390px;
+  margin: 0;
+  color: var(--muted);
+  font-size: .96rem;
+}
+
+.auth-card form {
+  display: grid;
+  gap: 1.15rem;
+  margin-top: 1.8rem;
+}
+
+.auth-card label {
+  gap: .55rem;
+  color: var(--ink);
+  font-size: .76rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.auth-card input,
+.auth-card select,
+.auth-card textarea {
+  min-height: 3.15rem;
+  border-color: rgba(var(--ink-rgb), .16);
+  border-radius: 12px;
+  background: rgba(var(--bg-rgb), .82);
+  color: var(--ink);
+  font-size: 1rem;
+  letter-spacing: normal;
+  text-transform: none;
+  transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.auth-card input:focus,
+.auth-card select:focus,
+.auth-card textarea:focus {
+  border-color: var(--gold);
+  background: var(--field);
+  box-shadow: 0 0 0 3px rgba(var(--accent-rgb), .09);
+  outline: none;
+}
+
+.auth-card textarea {
+  min-height: 150px;
+  padding-top: .85rem;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+.auth-card form > button {
+  width: 100%;
+  min-height: 3.3rem;
+  margin-top: .35rem;
+  border-radius: 999px;
+  font-size: .82rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.auth-card .switch {
+  margin: 1.35rem 0 0;
+  color: var(--muted);
+  text-align: center;
+  font-size: .88rem;
+}
+
+.auth-card .switch a {
+  padding-bottom: .12rem;
+  border-bottom: 1px solid var(--gold);
+  color: var(--gold-light);
+  font-weight: 700;
+}
+
+/* decorative orbs behind the card */
+.auth-shell::after {
+  position: absolute;
+  z-index: -1;
+  top: 10%;
+  right: 8%;
+  width: min(34vw, 340px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(var(--accent-rgb), .45), rgba(var(--accent-rgb), 0) 68%);
+  content: "";
+  animation: float 10s ease-in-out infinite;
+}
+.auth-card { position: relative; animation: rise .7s cubic-bezier(.2, .7, .2, 1) both; }
+.auth-card::before {
+  position: absolute;
+  top: -1px;
+  right: 28px;
+  left: 28px;
+  height: 4px;
+  border-radius: 0 0 6px 6px;
+  background: linear-gradient(90deg, var(--brand), var(--gold));
+  content: "";
+}
+#form-message:empty, #feedback-message:empty { display: none; }

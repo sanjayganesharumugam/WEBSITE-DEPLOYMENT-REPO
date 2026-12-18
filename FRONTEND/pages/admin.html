@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#065f46">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="../js/theme.js"></script>
+  <title>Admin dashboard | Restaurant Elegance</title>
+  <link rel="icon" type="image/png" href="../images/branding/favicon.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+  <link rel="stylesheet" href="../css/orders.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body class="admin-page">
+  <header class="site-header">
+    <a class="brand" href="menu.html" aria-label="Restaurant Elegance home">
+      <img src="../images/branding/restaurant-elegance-logo-white.png" alt="Restaurant Elegance">
+    </a>
+    <nav class="main-nav" aria-label="Admin navigation">
+      <a href="menu.html">Customer menu</a>
+      <a class="active" href="admin.html">Orders</a>
+      <a href="inventory.html">Inventory</a>
+      <a href="analytics.html">Analytics</a>
+      <a href="#" data-signout>Sign out</a>
+    </nav>
+  </header>
+  <main class="container admin-main">
+    <section class="admin-section order-management" aria-labelledby="order-management-title">
+      <div class="page-heading">
+        <p class="eyebrow">Restaurant operations</p>
+        <h1 id="order-management-title">Order management</h1>
+        <p class="muted">Update an order to notify its tracking page.</p>
+      </div>
+      <div id="admin-orders" aria-live="polite"></div>
+    </section>
+    <section class="admin-section menu-management" aria-labelledby="menu-management-title">
+      <div class="page-heading">
+        <p class="eyebrow">Menu management</p>
+        <h2 id="menu-management-title">Menu items</h2>
+        <p class="muted">Keep your dishes and availability up to date.</p>
+      </div>
+      <form id="menu-form" class="panel form-grid">
+        <input type="hidden" name="id">
+        <label>Dish name<input name="name" maxlength="120" required></label>
+        <label>Category<input name="category" maxlength="80" required></label>
+        <label>Description<textarea name="description" maxlength="2000"></textarea></label>
+        <label>Price (INR)<input name="price" type="number" min="0.01" step="0.01" required></label>
+        <label>Image URL<input name="imageUrl" maxlength="500"></label>
+        <label><span><input name="available" type="checkbox" checked style="display:inline;width:auto"> Available to order</span></label>
+        <div class="row"><button type="submit">Save dish</button><button id="cancel-edit" class="secondary" type="button">Clear form</button></div>
+      </form>
+      <div class="table-wrap"><table><thead><tr><th>Dish</th><th>Category</th><th>Price</th><th>Availability</th><th></th></tr></thead><tbody id="admin-menu"></tbody></table></div>
+    </section>
+  </main>
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

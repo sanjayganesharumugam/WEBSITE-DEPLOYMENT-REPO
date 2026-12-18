@@ -1,0 +1,22 @@
+# Java / Maven build files
+BACKEND/target/
+BACKEND/target_jdk21_backup/
+BACKEND/target_old/
+*.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-prod.properties
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

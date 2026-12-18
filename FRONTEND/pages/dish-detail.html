@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#065f46">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="../js/theme.js"></script>
+  <title>Dish details | Restaurant Elegance</title>
+  <link rel="icon" type="image/png" href="../images/branding/favicon.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/menu.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="menu.html" aria-label="Restaurant Elegance home">
+      <img src="../images/branding/restaurant-elegance-logo-white.png" alt="Restaurant Elegance">
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="menu.html">Menu</a>
+      <a href="cart.html">Cart</a>
+      <a href="orders.html">My orders</a>
+    </nav>
+  </header>
+  <main class="container dish-detail-page">
+    <p class="dish-back-link"><a href="menu.html">← Back to menu</a></p>
+    <div id="dish-detail" aria-live="polite"></div>
+  </main>
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/dish-detail.js"></script>
+</body>
+</html>

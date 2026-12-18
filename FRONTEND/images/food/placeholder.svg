@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Restaurant Elegance dish placeholder">
+  <rect width="800" height="520" fill="#e8efe2"/>
+  <circle cx="400" cy="260" r="155" fill="#fffdf8"/>
+  <circle cx="400" cy="260" r="122" fill="#d9e3d3"/>
+  <path d="M330 277c30-80 110-80 140 0-35 42-105 42-140 0Z" fill="#8b9b66"/>
+  <circle cx="375" cy="244" r="13" fill="#c8984d"/><circle cx="424" cy="232" r="11" fill="#b85e46"/>
+  <text x="400" y="458" text-anchor="middle" fill="#245c45" font-family="sans-serif" font-size="24">Freshly prepared with care</text>
+</svg>

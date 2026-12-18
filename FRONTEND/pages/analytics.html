@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#065f46">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="../js/theme.js"></script>
+  <title>Analytics | Restaurant Elegance</title>
+  <link rel="icon" type="image/png" href="../images/branding/favicon.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+  <link rel="stylesheet" href="../css/analytics.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body class="admin-page">
+  <header class="site-header">
+    <a class="brand" href="menu.html" aria-label="Restaurant Elegance home">
+      <img src="../images/branding/restaurant-elegance-logo-white.png" alt="Restaurant Elegance">
+    </a>
+    <nav class="main-nav" aria-label="Admin navigation">
+      <a href="menu.html">Customer menu</a>
+      <a href="admin.html">Orders</a>
+      <a href="inventory.html">Inventory</a>
+      <a class="active" href="analytics.html">Analytics</a>
+      <a href="#" data-signout>Sign out</a>
+    </nav>
+  </header>
+  <main class="container admin-main analytics-page">
+    <div class="page-heading">
+      <p class="eyebrow">Restaurant operations</p>
+      <h1>Analytics</h1>
+      <p class="muted">A snapshot of order activity and stock alerts.</p>
+    </div>
+    <div id="analytics-content" aria-live="polite">Loading analytics…</div>
+  </main>
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/analytics.js"></script>
+</body>
+</html>

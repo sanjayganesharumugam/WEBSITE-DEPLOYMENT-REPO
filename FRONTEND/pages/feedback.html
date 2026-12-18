@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#065f46">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="../js/theme.js"></script>
+  <title>Share feedback | Restaurant Elegance</title>
+  <link rel="icon" type="image/png" href="../images/branding/favicon.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/auth.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body class="auth-page">
+  <header class="site-header">
+    <a class="brand" href="menu.html" aria-label="Restaurant Elegance home"><img src="../images/branding/restaurant-elegance-logo-white.png" alt="Restaurant Elegance"></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="menu.html">Menu</a>
+      <a href="orders.html">My orders</a>
+    </nav>
+  </header>
+  <main class="auth-shell">
+    <section class="auth-card feedback-card" aria-labelledby="feedback-title">
+      <p class="eyebrow">We'd love to hear from you</p>
+      <h1 id="feedback-title">Share feedback</h1>
+      <p class="auth-intro">Tell us how we can make your next visit even better.</p>
+      <form id="feedback-form">
+        <label>Order number<input name="orderId" type="number" min="1" required></label>
+        <label>Rating
+          <select name="rating" required>
+            <option value="5">5 — Wonderful</option>
+            <option value="4">4 — Great</option>
+            <option value="3">3 — Good</option>
+            <option value="2">2 — Could be better</option>
+            <option value="1">1 — Not great</option>
+          </select>
+        </label>
+        <label>Your comments<textarea name="comments" maxlength="2000" required></textarea></label>
+        <div id="feedback-message" aria-live="polite"></div>
+        <button type="submit">Send feedback</button>
+      </form>
+    </section>
+  </main>
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/feedback.js"></script>
+</body>
+</html>
