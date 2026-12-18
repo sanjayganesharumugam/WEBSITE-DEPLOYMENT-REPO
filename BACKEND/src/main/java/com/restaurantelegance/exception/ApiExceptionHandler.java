@@ -33,8 +33,10 @@ public class ApiExceptionHandler {
         return response(HttpStatus.SERVICE_UNAVAILABLE, ex.getMessage());
     }
 
-    @ExceptionHandler(RazorpayException.class)
+        @ExceptionHandler(RazorpayException.class)
     ResponseEntity<Map<String, Object>> paymentProviderError(RazorpayException ex) {
+        org.slf4j.LoggerFactory.getLogger(ApiExceptionHandler.class)
+                .error("Razorpay request failed: {}", ex.getMessage());
         return response(HttpStatus.BAD_GATEWAY, "Payment provider request failed");
     }
 
